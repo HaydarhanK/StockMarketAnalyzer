@@ -1,0 +1,21 @@
+# =============================================================================
+# StockMarketAnalyzer — Python Dependencies
+# =============================================================================
+
+# Core data manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Financial data retrieval
+yfinance>=0.2.31
+
+# Statistical modelling & time-series analysis
+statsmodels>=0.14.0
+scipy>=1.11.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.13.0
+
+# Testing
+pytest>=7.4.0
